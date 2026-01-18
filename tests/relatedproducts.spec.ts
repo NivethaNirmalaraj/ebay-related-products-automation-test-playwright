@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { ProductPage } from '../pages/ProductPage';
-import { RelatedProductsPage } from '../pages/RelatedProductspage';
+import { RelatedProductsPage } from '../pages/RelatedProductsPage';
 
 const MOCK_HTML = `
 <!DOCTYPE html>
